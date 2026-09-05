@@ -125,8 +125,23 @@
         <span id="alertText" class="text-sm font-bold">Teks tersalin!</span>
     </div>
 
-    <script>
-        const DEFAULT_TEMPLATE = "Halo [NAMA],\n\nBerikut adalah link galeri foto eksklusif Anda untuk proses seleksi:\n[LINK]\n\nSilakan klik link di atas. Jika ada pertanyaan, balas pesan ini ya. Terima kasih!";
+    <script>const DEFAULT_TEMPLATE = `Halo [NAMA] 👋
+
+Berikut link galeri foto Anda untuk proses seleksi:
+
+📸 [LINK]
+
+Untuk menyimpan dan mengakses foto original, berikut link Google Drive:
+
+☁️ [DRIVE_LINK]
+
+Silakan gunakan link galeri di atas untuk melakukan proses seleksi foto.
+
+Jika ada pertanyaan atau kendala saat membuka galeri, silakan balas pesan ini ya. 😊
+
+Terima kasih sudah mempercayakan momen spesial Anda kepada byUnmam Photography. 🤍
+
+— byUnmam Photography`;
 
         document.addEventListener("DOMContentLoaded", () => {
             // Setup Base URL
