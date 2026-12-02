@@ -10,17 +10,17 @@ const CONFIG_APP = {
     //namaVendor: "Portal Client",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    //googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
+    //googleApiKey: "AIzaSyAKb-loYsRf3h1hx4N006KycxlokQwLJjI",
 
     // 3. URL Server (Google Apps Script Web App) - OPSIONAL
     //    Isi dengan URL hasil Deploy > Web app dari Code.gs (lihat PANDUAN_SERVER.md).
     //    Jika diisi: pilihan klien tersimpan otomatis ke Google Sheet, batas waktu dicek
     //    oleh server, dan link ke klien menjadi pendek (?c=KODE).
     //    Jika dikosongkan (""): aplikasi berjalan seperti biasa tanpa server.
-    urlServer: "",
+    urlServer: "https://script.google.com/macros/s/AKfycbyHqTLLXaE2h00GEjoTt4DMbY9nEf1gzgljHWiuTztN--61pWEf9etYXncyW8ZH6-Sufw/exec",
 
     // 4. Nomor WA admin (penerima list foto). Format 628xxx.
     //    Jika mode server aktif, nomor ini bisa diubah dari generatorLink (Pengaturan Studio)
     //    dan nilai di sini hanya menjadi cadangan.
-    //whatsappAdmin: "62821000000000" // <-- Ganti dengan nomor WA admin
+    //whatsappAdmin: "6285246286674" // <-- Ganti dengan nomor WA admin
 };
